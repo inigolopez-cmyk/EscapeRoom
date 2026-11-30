@@ -33,7 +33,7 @@ public:
 	UPROPERTY(VisibleAnywhere)
 	UStaticMeshComponent* keyItemMesh;
 
-	UPROPERTY(VisibleAnywhere)
+	UPROPERTY(EditAnywhere)
 	FString keyItemName;
 
 	void SetIsKeyPlaced(bool value);

@@ -6,6 +6,7 @@
 #include "GameFramework/Character.h"
 #include "Logging/LogMacros.h"
 #include "CollectableItem.h"
+#include "Lock.h"
 #include "EscapeRoomCharacter.generated.h"
 
 class UInputComponent;
